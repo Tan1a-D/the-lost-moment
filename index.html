@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101c25">
+  <meta name="description" content="THE LOST MOMENT — зимняя история о мгновениях, которые остаются с нами. 31 загадка декабря.">
+  <title>THE LOST MOMENT — Christmas Memory Mystery</title>
+  <link rel="icon" href="assets/seal.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="data.js"></script>
+  <script defer src="schedule.js"></script>
+  <script defer src="puzzles.js"></script>
+  <script defer src="effects.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body class="story-intro">
+  <a class="skip-link" href="#main">К содержимому</a>
+  <canvas id="snow-canvas" aria-hidden="true"></canvas>
+  <aside class="sidebar">
+    <a class="brand" href="#home" aria-label="THE LOST MOMENT — главная"><img src="assets/seal.svg" alt="" width="48" height="48"><span>THE LOST<br><b>MOMENT</b><small>CHRISTMAS MEMORY MYSTERY</small></span></a>
+    <div class="side-caption">ДЕКАБРЬ • 2026</div>
+    <nav aria-label="Разделы игры" id="navigation"></nav>
+    <div class="sidebar-bottom"><span class="tiny-star">✦</span><p>Некоторые мгновения<br>никогда не исчезают.</p><span class="signature">MEMORY</span></div>
+  </aside>
+  <div class="app-shell">
+    <header class="topbar"><span id="chapter-label">ИСТОРИЯ ОДНОГО ДЕКАБРЯ</span><div class="device-clock"><span class="live-dot" aria-hidden="true"></span><time id="device-time"></time></div><button class="sound-toggle" id="sound-toggle" aria-pressed="false" aria-label="Включить звуки истории">Звук выкл.</button><button class="icon-button" id="help" aria-label="Как играть">?</button></header>
+    <main id="main" tabindex="-1"></main>
+    <footer class="page-footer"><span>THE LOST MOMENT</span><span>31 день · одно потерянное мгновение</span><button id="intro-again">Об игре</button></footer>
+  </div>
+  <dialog id="game-dialog" aria-labelledby="dialog-title"><div id="dialog-content"></div><button class="dialog-close icon-button" aria-label="Закрыть окно">×</button></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <noscript><p class="noscript">Для игры включите JavaScript в браузере. Игра работает локально, без регистрации.</p></noscript>
+</body>
+</html>
